@@ -1,0 +1,6 @@
+/* students.css - Exercise 4: display students.xml with CSS only */
+class   { display: block; font-family: sans-serif; }
+student { display: block; margin: 0.4em 0; }   /* each student on its own line */
+name    { font-weight: bold; }                  /* names in bold */
+marks   { color: crimson; }                     /* marks in crimson */
+city, marks, email { margin-left: 1em; }

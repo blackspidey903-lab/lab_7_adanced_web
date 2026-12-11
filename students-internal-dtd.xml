@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE class [
+<!ELEMENT class (student+)>
+<!ELEMENT student (name, city, marks, email?)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT city (#PCDATA)>
+<!ELEMENT marks (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ATTLIST class name CDATA #REQUIRED>
+<!ATTLIST student roll ID #REQUIRED>
+]>
+<class name="CSIT248">
+  <student roll="r1"><name>Asha</name><city>Tashkent</city><marks>82</marks><email>asha@amity.uz</email></student>
+  <student roll="r2"><name>Ravi</name><city>Samarkand</city><marks>35</marks></student>
+  <student roll="r3"><name>Dilnoza</name><city>Tashkent</city><marks>100</marks></student>
+  <student roll="r4"><name>Timur</name><city>Bukhara</city><marks>48</marks></student>
+  <student roll="r5"><name>Durdona Sultanova</name><city>Tashkent</city><marks>75</marks></student>
+</class>

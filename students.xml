@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="students.xsl"?>
+<!DOCTYPE class SYSTEM "students.dtd">
+<class name="CSIT248">
+  <student roll="r1"><name>Asha</name><city>Tashkent</city><marks>82</marks><email>asha@amity.uz</email></student>
+  <student roll="r2"><name>Ravi</name><city>Samarkand</city><marks>35</marks></student>
+  <student roll="r3"><name>Dilnoza</name><city>Tashkent</city><marks>100</marks></student>
+  <student roll="r4"><name>Timur</name><city>Bukhara</city><marks>48</marks></student>
+  <student roll="r5"><name>Durdona Sultanova</name><city>Tashkent</city><marks>75</marks></student>
+</class>

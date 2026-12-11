@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<test>
+  <!-- (1) Asha as ONE empty element: all data in attributes.
+       A second email attribute is NOT possible: repeating an attribute name in
+       one tag is not well-formed (see exercise2-duplicate-attribute.xml). -->
+  <student roll="r1" name="Asha" city="Tashkent" marks="82" email="asha@amity.uz"/>
+
+  <!-- Fix: child elements may repeat, so two emails are fine -->
+  <student roll="r1">
+    <name>Asha</name>
+    <city>Tashkent</city>
+    <marks>82</marks>
+    <email>asha@amity.uz</email>
+    <email>asha.second@amity.uz</email>
+  </student>
+
+  <!-- (2) The same text twice: marks < 40 & city = "Bukhara" -->
+  <!-- 2a. escaped with entities -->
+  <rule>marks &lt; 40 &amp; city = "Bukhara"</rule>
+  <!-- 2b. inside a CDATA section -->
+  <rule><![CDATA[marks < 40 & city = "Bukhara"]]></rule>
+</test>

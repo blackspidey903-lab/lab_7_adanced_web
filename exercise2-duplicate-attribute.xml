@@ -1,0 +1,18 @@
+<!-- <?xml version="1.0" encoding="UTF-8"?>
+<test>
+  <student roll="r1" name="Asha" email="asha@amity.uz" email="asha.second@amity.uz"/>
+</test>
+<?xml version="1.0" encoding="UTF-8"?> -->
+
+<!-- Error here is repeating attributes -->
+<!-- fixed one -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<test>
+  <student roll="r1" name="Asha">
+    <email>asha@amity.uz</email>
+    <email>asha.second@amity.uz</email>
+  </student>
+</test>
+
+
